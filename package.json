@@ -1,0 +1,10 @@
+{
+  "name": "cmp309-lab3-university-course-system",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "University course management system demonstrating classes, property descriptors, callbacks and array methods",
+  "scripts": {
+    "start": "node main.js"
+  }
+}
